@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## KASBIFY structure
+- Keep reusable public and dashboard UI in src/components/kasbify and shared demo state in src/lib/demo.tsx; file routes stay under src/routes so navigation uses TanStack Router.
+- Demo role access is session-only UI simulation, not real authentication; do not persist profiles or present demo transactions as real. Lovable Cloud is connected but remains unused until the owner requests real accounts.
