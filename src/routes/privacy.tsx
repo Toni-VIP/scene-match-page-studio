@@ -1,0 +1,5 @@
+import { createFileRoute, Link } from '@tanstack/react-router';
+import { PublicLayout, DashboardLayout, DemoNotice } from '@/components/kasbify/shared';
+import { useDemo, pageHead, dateUz, money } from '@/lib/demo';
+export const Route=createFileRoute('/privacy')({head:()=>pageHead('Maxfiylik siyosati','Demo platformada ma’lumotlar qanday saqlanadi.'),component:Page});
+function Page(){return <PublicLayout><section className="page-hero"><div className="container"><div className="eyebrow">QORALAMA</div><h1>Maxfiylik siyosati</h1><p>Demo loyiha uchun qoralama matn.</p></div></section><section className="section"><div className="container"><div className="panel"><h3 className="mt-5">Nima saqlanadi</h3><p className="mt-3">Tanlangan demo rol, dars natijalari, topshiriqlar, arizalar va loyihalar.</p><h3 className="mt-5">Qayerda</h3><p className="mt-3">Faqat shu brauzer xotirasida (localStorage). Ilova ularni serverga yubormaydi.</p><h3 className="mt-5">O‘chirish</h3><p className="mt-3">Kabinetdagi Sozlamalar bo‘limida demoni tozalashingiz yoki brauzer ma’lumotlarini o‘chirishingiz mumkin.</p></div></div></section></PublicLayout>;}

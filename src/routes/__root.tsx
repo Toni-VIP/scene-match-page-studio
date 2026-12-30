@@ -85,12 +85,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "KASBIFY — O‘rgan. Bajar. Daromad top." },
       { name: "description", content: "O‘zbekiston yoshlari uchun amaliy ko‘nikmalar, kurslar va loyiha imkoniyatlari." },
-      { name: "author", content: "Lovable" },
       { property: "og:title", content: "KASBIFY — O‘rgan. Bajar. Daromad top." },
       { property: "og:description", content: "O‘zbekiston yoshlari uchun amaliy ko‘nikmalar, kurslar va loyiha imkoniyatlari." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;650;700;750;800&display=swap" },

@@ -1,0 +1,5 @@
+import { createFileRoute, Link } from '@tanstack/react-router';
+import { PublicLayout, DashboardLayout } from '@/components/kasbify/shared';
+import { useDemo, pageHead, dateUz, money } from '@/lib/demo';
+export const Route=createFileRoute('/admin')({head:()=>pageHead('Boshqaruv','Demo loyihalarni moderatsiya qilish.'),component:Page});
+function Page(){const d=useDemo();const set=(id:string,status:string)=>d.setProjects(d.projects.map(x=>x.id===id?{...x,status}:x));return <DashboardLayout role="admin" title="Loyihalar moderatsiyasi"><div className="project-list">{d.projects.map(p=><div className="project-card" key={p.id}><div className="project-card-top"><h3>{p.title}</h3><span className="badge">{p.status}</span></div><p>{p.company} · {money(p.budget)} · {dateUz(p.deadline)}</p>{p.status==='Tasdiqlash kutilmoqda'&&<div className="flex gap-3 mt-5"><button className="btn btn-primary" onClick={()=>set(p.id,'Ochiq')}>Tasdiqlash</button><button className="btn btn-outline" onClick={()=>set(p.id,'Rad etildi')}>Rad etish</button></div>}</div>)}</div></DashboardLayout>;}

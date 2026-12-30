@@ -1,0 +1,5 @@
+import { createFileRoute, Link } from '@tanstack/react-router';
+import { PublicLayout, DashboardLayout, DemoNotice } from '@/components/kasbify/shared';
+import { useDemo, pageHead, dateUz, money } from '@/lib/demo';
+export const Route=createFileRoute('/terms')({head:()=>pageHead('Foydalanish shartlari','Demo platforma shartlari.'),component:Page});
+function Page(){return <PublicLayout><section className="page-hero"><div className="container"><div className="eyebrow">QORALAMA</div><h1>Foydalanish shartlari</h1><p>Demo loyiha uchun qoralama matn.</p></div></section><section className="section"><div className="container"><div className="panel"><h3 className="mt-5">Demo rejim</h3><p className="mt-3">Kurslar, shaxslar, narxlar va loyihalar namuna. Haqiqiy to‘lov, shartnoma yoki ish taklifi yo‘q.</p><h3 className="mt-5">Kafolat</h3><p className="mt-3">KASBIFY ish yoki daromadni kafolatlamaydi.</p><h3 className="mt-5">Kiritilgan matnlar</h3><p className="mt-3">Sinov paytida shaxsiy yoki maxfiy ma’lumot kiritmang.</p></div></div></section></PublicLayout>;}
